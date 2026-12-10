@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=09090b&height=170&section=header&text=Wescley%20J%C3%BAnior&fontSize=42&fontColor=ffffff&desc=Computer%20Engineering%20%C2%B7%20Software%20%26%20Systems&descAlignY=68&descSize=16" width="100%" alt="Wescley Júnior" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=09090b&height=170&section=header&text=Wescley%20J%C3%BAnior&fontSize=42&fontColor=ffffff&desc=Computer%20Engineering%20-%20Software%20and%20Systems&descAlignY=68&descSize=16" width="100%" alt="Wescley Júnior" />
 </div>
 
 <div align="center">
@@ -15,6 +15,7 @@
 [![Projetos](https://img.shields.io/badge/Projetos-18181b?style=for-the-badge&logo=github&logoColor=white)](https://wescley.dev/projetos)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wescleyj/)
 [![Contato](https://img.shields.io/badge/Contato-27272a?style=for-the-badge&logo=gmail&logoColor=white)](https://wescley.dev/contato)
+![Profile Views](https://komarev.com/ghpvc/?username=wescleyj&color=09090b&style=for-the-badge&label=VIEWS)
 
 </div>
 
@@ -53,8 +54,16 @@ Contact     : wescleyjnavarro@gmail.com
 
 ### Activity & Languages
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wescleyj&theme=github_dark" width="100%" alt="Profile Details" />
+
+<br />
+
 <img src="./profile/top-langs.svg" height="175" alt="Most Used Languages" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=wescleyj&theme=dark&background=09090B&border=27272A&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A" height="175" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wescleyj&theme=github_dark&utcOffset=-3" height="175" alt="Productive Time" />
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wescleyj&theme=dark&background=09090B&border=27272A&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
 
 </div>
 
