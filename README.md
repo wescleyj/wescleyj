@@ -54,16 +54,8 @@ Contact     : wescleyjnavarro@gmail.com
 
 ### Activity & Languages
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wescleyj&theme=github_dark" width="100%" alt="Profile Details" />
-
-<br />
-
 <img src="./profile/top-langs.svg" height="175" alt="Most Used Languages" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wescleyj&theme=github_dark&utcOffset=-3" height="175" alt="Productive Time" />
-
-<br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=wescleyj&theme=dark&background=09090B&border=27272A&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wescleyj&theme=dark&background=09090B&border=27272A&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A" height="175" alt="GitHub Streak" />
 
 </div>
 
