@@ -14,7 +14,7 @@
 [![Blog](https://img.shields.io/badge/Blog-18181b?style=for-the-badge&logo=readthedocs&logoColor=white)](https://wescley.dev/blog)
 [![Projetos](https://img.shields.io/badge/Projetos-18181b?style=for-the-badge&logo=github&logoColor=white)](https://wescley.dev/projetos)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wescleyj/)
-[![Lattes](https://img.shields.io/badge/LATTES-09090b?style=for-the-badge&logo=googlescholar&logoColor=white)](https://lattes.cnpq.br/4256258086457675)
+[![Lattes](https://img.shields.io/badge/LATTES-09090b?style=for-the-badge)](https://lattes.cnpq.br/4256258086457675)
 [![Contato](https://img.shields.io/badge/Contato-27272a?style=for-the-badge&logo=gmail&logoColor=white)](https://wescley.dev/contato)
 ![Profile Views](https://komarev.com/ghpvc/?username=wescleyj&color=09090b&style=for-the-badge&label=VIEWS)
 
