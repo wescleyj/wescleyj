@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://wescley.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FAFAFA&background=09090B00&center=true&vCenter=true&width=640&lines=Computer+Engineering+%40+UFCIMG+(ex-CEFET-MG);Software+Dev+Intern+%40+EloGroup;Director+of+Projects+%40+Commit+Jr.;C+%7C+Java+%7C+Python+%7C+TypeScript+%7C+React;https%3A%2F%2Fwescley.dev" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FAFAFA&background=09090B00&center=true&vCenter=true&width=640&lines=Computer+Engineering+%40+UFCI/MG+(ex-CEFET-MG);Software+Dev+Intern+%40+EloGroup;Director+of+Projects+%40+Commit+Jr.;C+%7C+Java+%7C+Python+%7C+TypeScript+%7C+React;https%3A%2F%2Fwescley.dev" alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,6 +15,7 @@
 [![Projetos](https://img.shields.io/badge/Projetos-18181b?style=for-the-badge&logo=github&logoColor=white)](https://wescley.dev/projetos)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wescleyj/)
 [![Lattes](https://img.shields.io/badge/LATTES-09090b?style=for-the-badge)](https://lattes.cnpq.br/4256258086457675)
+[![DEV](https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/wescley_jr)
 [![Contato](https://img.shields.io/badge/Contato-27272a?style=for-the-badge&logo=gmail&logoColor=white)](https://wescley.dev/contato)
 ![Profile Views](https://komarev.com/ghpvc/?username=wescleyj&color=09090b&style=for-the-badge&label=VIEWS)
 
@@ -26,7 +27,7 @@
 wescley@archlinux
 ──────────────────
 Name        : Wescley Júnior Gonçalves Navarro
-Education   : Engenharia de Computação @ UFCIMG (antigo CEFET-MG)
+Education   : Engenharia de Computação @ UFCI/MG (antigo CEFET-MG)
 Work        : Estagiário em Desenvolvimento @ EloGroup
 Leadership  : Diretor de Projetos @ Commit Jr.
 Focus       : Full-Stack Web, Software Architecture, Low-Level & Systems
